@@ -33,15 +33,16 @@ Praticar os conceitos fundamentais do React, incluindo componentes funcionais, g
 ## 📁 Estrutura do Projeto
 
 ```
-click-counter-react/
+contador-cliques/
+├── node_modules/
 ├── public/
 ├── src/
-│   ├── components/
-│   │   └── Contador.jsx
-│   ├── App.jsx
+│   ├── App.js
 │   ├── index.js
-│   └── style.css
+│   └── ...
+├── package.json
 └── README.md
+
 ```
 
 ---
