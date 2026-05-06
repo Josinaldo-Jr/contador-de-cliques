@@ -1,11 +1,20 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 
 function Contador() {
-  const [count, setCount] = useState(0);
+  // 🔹 Lazy initialization (melhor prática)
+  const [count, setCount] = useState(() => {
+    const valorSalvo = localStorage.getItem("count");
+    return valorSalvo ? JSON.parse(valorSalvo) : 0;
+  });
 
   function incrementar() {
-    setCount(count + 1);
+    setCount((prev) => prev + 1);
   }
+
+  // 🔹 Persistência
+  useEffect(() => {
+    localStorage.setItem("count", JSON.stringify(count));
+  }, [count]);
 
   return (
     <div>
