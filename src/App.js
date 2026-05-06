@@ -1,12 +1,9 @@
 import React from "react";
-import Contador from "./Contador";
+import Contador from "./components/Contador";
+import "./App.css";
 
 function App() {
-  return (
-    <div>
-      <Contador />
-    </div>
-  );
+  return <Contador />;
 }
 
 export default App;
